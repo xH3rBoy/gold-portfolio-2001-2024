@@ -1,0 +1,17 @@
+# Data (never commit raw/proprietary data)
+data/raw/*
+!data/raw/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+*.pyc
+__pycache__/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Output (scegli una linea)
+# Se vuoi versionare le figure, commenta queste due righe:
+# output/figures/*
+# output/tables/*
